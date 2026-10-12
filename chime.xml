@@ -7,6 +7,6 @@
   <project path="kernel/xiaomi/chime" name="android_kernel_xiaomi_chime" remote="accord" clone-depth="1" />
   <project path="vendor/xiaomi/chime" name="android_vendor_xiaomi_chime" remote="accord" />
 
-  <!-- Straight from LineageOS, not forked: fork only when we need to change it -->
-  <project path="hardware/xiaomi" name="LineageOS/android_hardware_xiaomi" remote="github" />
+  <!-- LineageOS lineage-24.0 plus our fingerprint selector patch (dead sensor safe probing) -->
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="accord" />
 </manifest>
