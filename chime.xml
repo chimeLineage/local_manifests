@@ -13,6 +13,11 @@
        persist.vendor.sys.fp.vendor (the FPC module gives up while it says "none") -->
   <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="accord" />
 
+  <!-- LineageOS lineage-24.0 plus the qtipower.adpf switch: the bengal perf HAL has no
+       Picard hints, so the power HAL reports hint sessions and headroom unsupported -->
+  <remove-project name="LineageOS/android_vendor_qcom_opensource_power" />
+  <project path="vendor/qcom/opensource/power" name="android_vendor_qcom_opensource_power" remote="accord" groups="qcom,kaanapali-vendor" />
+
   <!-- LineageOS main plus the supl type on Vivo Internet (A-GPS over cellular on Vivo) -->
   <remove-project name="LineageOS/android_vendor_apn" />
   <project path="vendor/apn" name="android_vendor_apn" remote="accord" />
