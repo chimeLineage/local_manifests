@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- lt02wifi (Samsung Galaxy Tab 3 7.0 Wi-Fi, SM-T210) on lineage-17.1. Clone into .repo/local_manifests/
+     of a LineageOS lineage-17.1 init. The build takes the 6.6 kernel prebuilt from the vendor repo
+     (TARGET_PREBUILT_KERNEL); its source is android_kernel_samsung_lt02wifi-6.6, branch lt02wifi, built out
+     of tree. After the sync run device/samsung/lt02wifi/patches/aplicar.sh (frameworks, mesa, minigbm,
+     drm_hwcomposer, wifi and system/core patches). Build environment: t210/ambiente/LEIA.md in
+     chimeLineage/android-roms. -->
+<manifest>
+  <remote name="accord" fetch="ssh://git@accord.dravee.dev/chimeLineage/" />
+
+  <project path="device/samsung/lt02wifi" name="android_device_samsung_lt02wifi" remote="accord" revision="lineage-17.1" />
+  <project path="vendor/samsung/lt02wifi" name="android_vendor_samsung_lt02wifi" remote="accord" revision="lineage-17.1" />
+  <!-- LineageOS stopped at cm-14.1 here; its supplicant lib serves -->
+  <project path="hardware/marvell/wlan" name="LineageOS/android_hardware_marvell_wlan" remote="github" revision="cm-14.1" />
+  <project path="kernel/samsung/lt02" name="android_kernel_samsung_lt02" remote="accord" revision="lineage-17.1" />
+</manifest>
