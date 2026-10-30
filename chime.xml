@@ -10,8 +10,9 @@
   <project path="vendor/xiaomi/chime" name="android_vendor_xiaomi_chime" remote="accord" />
 
   <!-- LineageOS lineage-24.0 plus the fingerprint selector probing from an empty
-       persist.vendor.sys.fp.vendor (the FPC module gives up while it says "none") -->
-  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="accord" />
+       persist.vendor.sys.fp.vendor (the FPC module gives up while it says "none"). Our commits live on
+       chime-lineage-24.0; lineage-24.0 on accord is the plain LineageOS branch. -->
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="accord" revision="chime-lineage-24.0" />
 
   <!-- LineageOS lineage-24.0 plus the qtipower.adpf switch: the bengal perf HAL has no
        Picard hints, so the power HAL reports hint sessions and headroom unsupported -->
