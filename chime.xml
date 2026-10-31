@@ -19,6 +19,11 @@
   <remove-project name="LineageOS/android_vendor_qcom_opensource_power" />
   <project path="vendor/qcom/opensource/power" name="android_vendor_qcom_opensource_power" remote="accord" groups="qcom,kaanapali-vendor" />
 
+  <!-- LineageOS lineage-24.0-caf-sm8250 plus lib64 paths for a 64-bit audio HAL: without them it never loaded
+       the sound trigger HAL (the DSP "Ok Google" got rejected), the offload effects or GEF -->
+  <remove-project path="hardware/qcom-caf/sm8250/audio" />
+  <project path="hardware/qcom-caf/sm8250/audio" name="android_hardware_qcom_audio" remote="accord" revision="chime-lineage-24.0" groups="qcom,kona" />
+
   <!-- LineageOS main plus the supl type on Vivo Internet (A-GPS over cellular on Vivo) -->
   <remove-project name="LineageOS/android_vendor_apn" />
   <project path="vendor/apn" name="android_vendor_apn" remote="accord" />
