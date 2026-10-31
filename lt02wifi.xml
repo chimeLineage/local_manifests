@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- lt02wifi (Samsung Galaxy Tab 3 7.0 Wi-Fi, SM-T210) on lineage-15.1 (Android 8.1), boot closed on 19/10/2026
+     (build #16, sys.boot_completed=1; lineage-17.1 grew from here). Clone into .repo/local_manifests/ of a
+     `repo init -u https://github.com/LineageOS/android.git -b lineage-15.1`. After the sync run
+     device/samsung/lt02wifi/patches/aplicar.sh, then build in the Ubuntu 16.04 environment of t210/ambiente/LEIA.md
+     in chimeLineage/android-roms: ARVORE=lineage-15.1 build-lt02wifi.sh. -->
+<manifest>
+  <remote name="accord" fetch="ssh://git@accord.dravee.dev/chimeLineage/" />
+
+  <project path="device/samsung/lt02wifi" name="android_device_samsung_lt02wifi" remote="accord" revision="lineage-15.1" />
+  <project path="vendor/samsung/lt02wifi" name="android_vendor_samsung_lt02wifi" remote="accord" revision="lineage-15.1" />
+  <!-- LineageOS has no lineage-15.1 branch here; the cm-14.1 supplicant lib serves -->
+  <project path="hardware/marvell/wlan" name="LineageOS/android_hardware_marvell_wlan" remote="github" revision="cm-14.1" />
+  <project path="kernel/samsung/lt02" name="android_kernel_samsung_lt02" remote="accord" revision="lineage-15.1" />
+</manifest>
